@@ -31,7 +31,7 @@ The project allows users to manually perform jug operations and also includes an
 <h2>📸 Screenshot</h2>
 
 <p align="center">
-  <img src="assets/game.png" alt="Water Jug Game Screenshot" width="600"/>
+  <img src="Screenshot.png" alt="Water Jug Game Screenshot" width="600"/>
 </p>
 
 ---
