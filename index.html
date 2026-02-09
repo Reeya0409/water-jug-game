@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Water Jug AI Puzzle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>💧 Water Jug Puzzle with AI</h1>
+
+<!-- User Inputs -->
+<div>
+  Jug1: <input id="cap1" type="number" value="4">
+  Jug2: <input id="cap2" type="number" value="3">
+  Target: <input id="target" type="number" value="2">
+  <br><br>
+  <button onclick="startGame()">Start Game</button>
+  <button onclick="solveAI()">Solve Using AI (BFS)</button>
+</div>
+
+<h2 id="state">Game not started</h2>
+<h3 id="info">⏱ Time: 0 sec | 🔢 Moves: 0 | ⭐ Score: 0</h3>
+
+<div class="container">
+  <div class="jug"><div id="water1" class="water"></div></div>
+  <div class="jug"><div id="water2" class="water"></div></div>
+</div>
+
+<div>
+  <button onclick="fill1()">Fill Jug1</button>
+  <button onclick="fill2()">Fill Jug2</button>
+  <button onclick="empty1()">Empty Jug1</button>
+  <button onclick="empty2()">Empty Jug2</button>
+  <br>
+  <button onclick="pour12()">Pour 1 → 2</button>
+  <button onclick="pour21()">Pour 2 → 1</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
